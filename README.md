@@ -1,43 +1,43 @@
-# Ecommerce App (ecommerce-fronted)
+# Aplicación de Comercio Electrónico (ecommerce-fronted)
 
-A Quasar Project
+Un Proyecto Quasar
 
-## Install the dependencies
+## Instalar las dependencias
 
 ```bash
 yarn
-# or
+# o
 npm install
 ```
 
-### Start the app in development mode (hot-code reloading, error reporting, etc.)
+### Iniciar la aplicación en modo de desarrollo (recarga de código en caliente, reporte de errores, etc.)
 
 ```bash
 quasar dev
 ```
 
-### Lint the files
+### Revisar los archivos (lint)
 
 ```bash
 yarn lint
-# or
+# o
 npm run lint
 ```
 
-### Format the files
+### Formatear los archivos
 
 ```bash
 yarn format
-# or
+# o
 npm run format
 ```
 
-### Build the app for production
+### Construir la aplicación para producción
 
 ```bash
 quasar build
 ```
 
-### Customize the configuration
+### Personalizar la configuración
 
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+Ver [Configurando quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
