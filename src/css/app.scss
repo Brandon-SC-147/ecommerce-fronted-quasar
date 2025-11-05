@@ -1,1 +1,74 @@
 // app global css in SCSS form
+
+// Fondo bonito relacionado al ecommerce para páginas de auth
+.auth-page {
+  min-height: 100vh;
+  padding: 24px;
+  /* Degradado base */
+  background:
+    radial-gradient(1200px 600px at 20% 10%, rgba(0, 153, 255, 0.18) 0%, rgba(0, 0, 0, 0) 60%),
+    radial-gradient(1000px 500px at 80% 90%, rgba(255, 102, 0, 0.12) 0%, rgba(0, 0, 0, 0) 60%),
+    linear-gradient(180deg, #eef2f7 0%, #eef1f6 100%);
+  /* Patrón SVG sutil con íconos de ecommerce (carrito, etiqueta, caja) */
+  background-image: url("data:image/svg+xml;utf8,\
+			<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'>\
+				<defs>\
+					<style>\
+						.i{fill:%23ffffff0f} /* blanco con opacidad baja */\
+					</style>\
+				</defs>\
+				<!-- Carrito -->\
+				<path class='i' d='M20 28h10l8 40h56l6-24H44'/>\
+				<circle class='i' cx='56' cy='78' r='6'/>\
+				<circle class='i' cx='92' cy='78' r='6'/>\
+				<!-- Etiqueta -->\
+				<path class='i' d='M104 18l20 20-22 22-20-20V20z'/>\
+				<!-- Caja -->\
+				<path class='i' d='M18 98l28-10 28 10v26l-28 10-28-10z'/>\
+			</svg>");
+  background-blend-mode: screen, normal, normal;
+  background-repeat: repeat, no-repeat, no-repeat;
+}
+
+/* Variante minimalista: fondo simple y limpio */
+.auth-page.bg-light {
+  background: #f5f7fa !important;
+  background-image: none !important;
+}
+
+/* Inputs más claros y legibles */
+.auth-page .q-field--filled .q-field__control {
+  background: #f3f4f6;
+}
+.auth-page .q-field--filled .q-field__native {
+  color: #111827;
+}
+.auth-page .q-field--filled .q-placeholder {
+  color: #9ca3af;
+}
+
+/* Estado de error sutil */
+.auth-page .q-field--error .q-field__control {
+  border-color: #e57373 !important;
+  box-shadow: inset 0 0 0 1px rgba(229, 115, 115, 0.5);
+}
+
+.auth-page .q-btn.full-width {
+  width: 100%;
+}
+
+/* Responsive: evitar que "flote" en pantallas altas y asegurar 90% en móvil */
+@media (max-width: 640px) {
+  .auth-page .auth-card {
+    width: 90%;
+  }
+}
+
+/* Checkbox más visible sobre fondo claro */
+.auth-page .q-checkbox .q-checkbox__bg {
+  border: 2px solid #c7cdd9;
+}
+.auth-page .q-checkbox.q-checkbox--truthy .q-checkbox__bg {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+}
